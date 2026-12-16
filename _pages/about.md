@@ -120,7 +120,7 @@ Before joining Tsinghua University, I was a post-doc researcher at ETH Zurich (2
 {: #publications }
 *$^\dagger$ indicates (co-)corresponding authors.*
 
-- [USENIX Security] <u>CtrlOracle: Exploiting Control-Plane Side Channels to Recover User Inputs in Confidential Cloud LLM Serving</u>.  
+- [**USENIX Security**] <u>CtrlOracle: Exploiting Control-Plane Side Channels to Recover User Inputs in Confidential Cloud LLM Serving</u>.  
 Zheng Zhang, Guanlong Wu, **Yuanyuan Yuan**$^\dagger$, Sen Deng, Shuai Wang, Yinqian Zhang.  
 In *36th USENIX Security Symposium*, 2027.  
 
