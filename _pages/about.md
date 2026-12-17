@@ -120,12 +120,16 @@ Before joining Tsinghua University, I was a post-doc researcher at ETH Zurich (2
 {: #publications }
 *$^\dagger$ indicates corresponding author(s).*
 
+- [**ICLR**] <u>Recovering What Embeddings Lose: Detecting Cache Poisoning in LLM Semantic Caches</u>.  
+Zihan Zhang, Shuangjie Yao, Zesen Liu, Zhixiang Zhang, Wai Ip Lai, Dung Hiu Hilton Yeung, Chun Kit Zhang, Fuchen Ma, **Yuanyuan Yuan**, Yu Jiang, and Dongdong She.  
+In *International Conference on Learning Representations*, 2027.  
+
 - [**USENIX Security**] <u>CtrlOracle: Exploiting Control-Plane Side Channels to Recover User Inputs in Confidential Cloud LLM Serving</u>.  
-Zheng Zhang, Guanlong Wu, **Yuanyuan Yuan**$^\dagger$, Sen Deng, Shuai Wang, Yinqian Zhang.  
+Zheng Zhang, Guanlong Wu, **Yuanyuan Yuan**$^\dagger$, Sen Deng, Shuai Wang, and Yinqian Zhang.  
 In *36th USENIX Security Symposium*, 2027.  
 
 - [**ICSE**] <u>SkillReducer: Structure-aware Debloating of LLM Agent Skills</u>.  
-Yudong Gao, Zongjie Li, **Yuanyuan Yuan**, Zimo Ji, Pingchuan Ma, and Shuai Wang.  
+Yudong Gao, Zongjie Li, **Yuanyuan Yuan**, Zimo Ji, Pingchuan Ma, Shuai Wang.  
 In *49th IEEE/ACM International Conference on Software Engineering*, 2027.  
 [[preprint]](https://arxiv.org/abs/2603.29919)
 
