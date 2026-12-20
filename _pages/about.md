@@ -81,7 +81,7 @@ Before joining Tsinghua University, I was a post-doc researcher at ETH Zurich (2
 
 ### Program Committee:
 
-- **2027:** IEEE S&P, USENIX Security, CCS, FSE, ICSE, ISSTA
+- **2027:** IEEE S&P, USENIX Security, CCS, FSE, ICSE, ISSTA, ASE
 - **2026:** USENIX Security, CCS, ICSE, ISSTA
 - **2025:** LMPL@SPLASH, LAMPS@CCS, DeepTest@ICSE
 - **2023:** USENIX Security (AE)
@@ -89,7 +89,7 @@ Before joining Tsinghua University, I was a post-doc researcher at ETH Zurich (2
 
 ### Reviewer:
 
-- **2027:** ICLR
+- **2027:** ICLR, KDD, CVPR
 - **2026:** TOSEM, TDSC, TCAD
 - **2025:** TOSEM, TDSC, TSE
 
