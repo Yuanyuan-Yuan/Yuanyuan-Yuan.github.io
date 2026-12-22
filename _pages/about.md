@@ -122,7 +122,7 @@ Before joining Tsinghua University, I was a post-doc researcher at ETH Zurich (2
 
 - [**TSE**] <u>Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw</u>.  
 Chijin Zhou, Quan Zhang$^\dagger$, Gwihwan Go, Juanen Li, **Yuanyuan Yuan**$^\dagger$, Yu Jiang, Geguang Pu, and Bin Gu.  
-In *IEEE Transactions on Software Engineering*, 2026.  
+In *IEEE Transactions on Software Engineering*, 2027.  
 
 - [**ICLR**] <u>Recovering What Embeddings Lose: Detecting Cache Poisoning in LLM Semantic Caches</u>.  
 Zihan Zhang, Shuangjie Yao, Zesen Liu, Zhixiang Zhang, Wai Ip Lai, Dung Hiu Hilton Yeung, Chun Kit Zhang, Fuchen Ma, **Yuanyuan Yuan**, Yu Jiang, and Dongdong She.  
